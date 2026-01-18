@@ -1,0 +1,5 @@
+00:52,Bill
+01:15,David
+01:32,Jeff
+01:55,Ronald
+02:03,Trump
